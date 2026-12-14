@@ -1,0 +1,97 @@
+# Express.js & PostgreSQL REST API
+
+A RESTful backend API built using Express.js and PostgreSQL
+with MVC architecture.
+
+## Technologies Used
+
+- Node.js
+- Express.js
+- PostgreSQL
+- Joi Validator
+- Dotenv
+- CORS
+- Nodemon
+- CommonJS
+
+## Features
+
+- User CRUD operations
+- PostgreSQL database connection
+- MVC folder structure
+- Request data validation using Joi
+- Error handling middleware
+- Environment variable configuration
+
+## Folder Structure
+
+```text
+src/
+├── config/
+│   └── db.js
+├── controller/
+│   └── userController.js
+├── data/
+├── middlewares/
+├── models/
+│   └── userModel.js
+├── routes/
+│   └── userroutes.js
+├── validators/
+└── index.js
+```
+
+## Installation
+
+1. Clone the repository.
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Create a `.env` file in the root directory.
+
+```env
+PORT=3001
+DB_USER=postgres
+DB_HOST=localhost
+DB_NAME=project
+DB_PORT=5432
+DB_PASSWORD=your_password_here
+```
+
+4. Create the PostgreSQL database.
+
+5. Start the development server:
+
+```bash
+npm run dev
+```
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | /api/users | Get all users |
+| GET | /api/users/:id | Get user by ID |
+| POST | /api/users | Create a user |
+| PUT | /api/users/:id | Update a user |
+| DELETE | /api/users/:id | Delete a user |
+
+## Server
+
+The server runs at:
+
+http://localhost:3001
+
+## Security
+
+Database credentials are stored in the `.env` file.
+The `.env` file is excluded from Git using `.gitignore`.
+
+## Project Purpose
+
+This project was created to learn backend development,
+REST APIs, PostgreSQL, MVC architecture, and middleware
+using Express.js.
